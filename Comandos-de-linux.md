@@ -11,10 +11,10 @@
 **less** is a Linux command that permits you to view text files.
 
 **touch command** The touch command is a standard program for Unix/Linux operating systems, that is used to create, change and modify timestamps of a file.
-*-a, change the access time only
--c, if the file does not exist, do not create it
--d, update the access and modification times
--m, change the modification time only
--r, use the access and modification times of file
+- -a, change the access time only
+- -c, if the file does not exist, do not create it
+- -d, update the access and modification times
+- -m, change the modification time only
+- -r, use the access and modification times of file
 -t, creates a file using a specified time
 
