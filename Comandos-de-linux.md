@@ -18,3 +18,10 @@
 - -r, use the access and modification times of file
 -t, creates a file using a specified time
 
+**mv** A simple way to rename files and folders is with the mv command (shortened from “move”). Its primary purpose is moving files and folders, but it can also rename them, since the act of renaming a file is interpreted by the filesystem as moving it from one name to another. Example: mv filename1.ext filename2.ext. “filename1.ext” is the original, “old” name of the file, and “filename2.ext” is the new name.
+
+**cp** is a Linux shell command to copy files and directories. The ‘cp’ command works by specifying a source followed by the destination. For example, say we want to copy the /tmp/test file to /root, this would be done as follows:
+cp /tmp/test /root/
+
+
+
